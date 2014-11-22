@@ -1,5 +1,9 @@
 Welcome to the syncsheets-oc wiki!
 
-first i would likt to test the images
+First i would likt to test the images. I can align the image here to the right and have a text on left.
 
-[[[screenshot.jpg]]](./screenshot.jpg)
+[[[screenshot.jpg|width=250px|align=right]]](./screenshot.jpg) 
+
+<img alt="text" src="/screenshot.jpg"/>
+
+Then i continue to write here.
