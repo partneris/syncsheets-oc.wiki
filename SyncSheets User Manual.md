@@ -9,7 +9,7 @@ Make sure you have a Google account. You need one to use Google Sheets anyway.
 ### Opencart 1.5.x
 
 1. Copy files to your Opencart installation.  
-[![screenshot - how to copy files](https://docs.google.com/drawings/d/1sn1eue73q3-pPkxyniHEt9oa7wELoHidtdkGPObKqoI/pub?w=250)](https://docs.google.com/drawings/d/1sn1eue73q3-pPkxyniHEt9oa7wELoHidtdkGPObKqoI/pub?w=960)
+![screenshot - how to copy files](https://docs.google.com/drawings/d/1sn1eue73q3-pPkxyniHEt9oa7wELoHidtdkGPObKqoI/pub?w=960&h=443)
 
 2. go to *Extensions → Product Feeds* and click on Install against *Ⓟ SyncSheets*
 
