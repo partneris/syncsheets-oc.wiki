@@ -19,18 +19,18 @@ Make sure you have a Google account. You need one to use Google Sheets anyway.
 
 Coming soon…
 
-Terminology
+## Terminology
 
-Your first pull
+## Your first pull
 
-Your first push
+## Your first push
 
-Limitations
+## Limitations
 
-# Must Read before start!
+## What is not supported yet!
 
 Do not merge cells - this is not tested and may cause unpredictable results.
 
 Do not hide rows - this is not tested.
 
-Data input requirements:
+## Data input requirements:
