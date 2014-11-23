@@ -27,6 +27,7 @@ Coming soon…
   <dt>push</dt>
   <dd>Push data from Google Sheets to your e-Commerce store.</dd>
 </dl>
+To be continued...
 
 ## Your first pull
 coming soon...
@@ -35,11 +36,31 @@ coming soon...
 coming soon...
 
 ## Adding images to products
+There are two columns that are used to store product images:
 
-### Manual
+* `image` - this column stores the main product image file name,
+* `additional_images` - this column stores file names of additional images. There can be more than one. Multiple file names are separated with `|` (pipe) symbol by default.
 
-### Semi-automatic
-Syncsheets al
+File name should include the path starting from images base directory.
+
+You can add images [manually](#manual-way-of-adding-images) or [semi-automatically](#semi-automatic-way-of-adding-images).
+
+### Manual way of adding images
+The most basic way is to add the image file name by entering it directly into the cell of the corresponding product line.
+> Example
+
+> You can find Opencart base image directory in `admin/config.php` as variable which usually is in `<your-opencart-base-dir>/image` directory. For example:
+```
+define('DIR_IMAGE', '/home/myid/public_html/image/');
+```
+Images, that are acessible from the image manager are in `<your-opencart-base-dir>/image/data/` -- so, for example, if you have image1.jpg as main image and image2.jpg and image3.jpg as additional images, you would write the following in the cells.
+
+> ![screenshot-writing-image-file-names-in-cells](image/screenshot-writing-image-file-names-in-cells.png)
+
+### Semi-automatic way of adding images
+SyncSheets allows you to populate image file names from the list of all file names. The pre-requisite is to have naming convention for filenames.
+
+To be continued...
 
 ## Limitations
 coming soon...
@@ -58,4 +79,5 @@ Products cannot be deleted using the spreadsheet. If you delete row with product
 
 To delete product completely you need to delete it from store **and** from spreadsheet.
 
-## Data input requirements:
+## Data input requirements
+coming soon...
