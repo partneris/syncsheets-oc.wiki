@@ -20,6 +20,13 @@ Make sure you have a Google account. You need one to use Google Sheets anyway.
 Coming soon…
 
 ## Terminology
+<dl>
+  <dt>pull</dt>
+  <dd>Fetch data from your e-Commerce store to Google Sheets.</dd>
+
+  <dt>push</dt>
+  <dd>Push data from Google Sheets to your e-Commerce store.</dd>
+</dl>
 
 ## Your first pull
 
