@@ -1,4 +1,4 @@
-SyncSheets User Manual
+This is a very first draft of SyncSheets User Manual
 
 # Getting Started
 
