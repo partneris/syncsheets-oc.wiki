@@ -59,5 +59,3 @@ Products cannot be deleted using the spreadsheet. If you delete row with product
 To delete product completely you need to delete it from store **and** from spreadsheet.
 
 ## Data input requirements:
-
-![test screenshot](screenshot.jpg)
