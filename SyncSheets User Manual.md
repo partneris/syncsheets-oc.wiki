@@ -28,6 +28,7 @@ Coming soon…
 ## Limitations
 
 ## What is not supported yet!
+This section lists functionality that is not tested or is not supported. These funcions **should not** be used.
 
 ### Merging cells
 Do not merge cells - this is not tested and may cause unpredictable results.
