@@ -29,8 +29,15 @@ Coming soon…
 
 ## What is not supported yet!
 
+### Merging cells
 Do not merge cells - this is not tested and may cause unpredictable results.
 
+### Hiding rows
 Do not hide rows - this is not tested.
+
+###Delition of products
+Products cannot be deleted using the spreadsheet. If you delete row with product, it will not be deleted from the store.
+
+To delete product completely you need to delete it from store **and** from spreadsheet.
 
 ## Data input requirements:
