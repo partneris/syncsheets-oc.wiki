@@ -29,10 +29,20 @@ Coming soon…
 </dl>
 
 ## Your first pull
+coming soon...
 
 ## Your first push
+coming soon...
+
+## Adding images to products
+
+### Manual
+
+### Semi-automatic
+Syncsheets al
 
 ## Limitations
+coming soon...
 
 ## What is not supported yet!
 This section lists functionality that is not tested or is not supported. These funcions **should not** be used.
@@ -49,3 +59,5 @@ Products cannot be deleted using the spreadsheet. If you delete row with product
 To delete product completely you need to delete it from store **and** from spreadsheet.
 
 ## Data input requirements:
+
+![test screenshot](screenshot.jpg)
