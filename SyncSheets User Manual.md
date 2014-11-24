@@ -53,7 +53,7 @@ The most basic way is to add the image file name by entering it directly into th
 ```
 define('DIR_IMAGE', '/home/myid/public_html/image/');
 ```
-Images, that are acessible from the image manager are in `<your-opencart-base-dir>/image/data/` -- so, for example, if you have image1.jpg as main image and image2.jpg and image3.jpg as additional images, you would write the following in the cells.
+Images, that are acessible from the Opencart image manager are in `<your-opencart-base-dir>/image/data/` -- so, for example, if you have image1.jpg as main image and image2.jpg and image3.jpg as additional images, you would write the following in the cells.
 
 > ![screenshot-writing-image-file-names-in-cells](image/screenshot-writing-image-file-names-in-cells.png)
 
