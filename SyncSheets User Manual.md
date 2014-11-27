@@ -1,6 +1,12 @@
 This is a very first draft of SyncSheets User Manual
 
 # Getting Started
+## Prerequisites
+In order to install and use SyncSheets you must have:
+
+* Google account,
+* PHP v5.4 or later on your Opencart server,
+* Opencart versions 1.5.5.1 or later.
 
 ## Installation
 
