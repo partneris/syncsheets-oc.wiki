@@ -41,6 +41,13 @@ coming soon...
 ## Your first push
 coming soon...
 
+## Adding New Products
+
+1. Fill the product data in a new row;
+2. Enter some non-numeric value in the leftmost column *product_id*. For example, "new1";
+3. Repeat steps 1 and 2 for adding more products. **Note** that the non-numeric value in the column **_product_id_ must be unique**. For exmample, it may be "new2" and "new3" for second and third new product;
+4. Select the newly created rows and click on menu *Syncsheets->Push Selected Rows*.
+
 ## Adding images to products
 There are two columns that are used to store product images:
 
